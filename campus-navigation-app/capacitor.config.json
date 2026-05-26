@@ -1,0 +1,6 @@
+{
+  "appId": "com.campus.navigation",
+  "appName": "CampusNavigationApp",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
